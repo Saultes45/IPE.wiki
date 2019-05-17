@@ -1,5 +1,6 @@
 Welcome to the IPE wiki!
 
+IPE manual URL: > http://ipe.otfried.org/manual/manual_27.html
 
 Path to the stylesheets:
 
@@ -50,3 +51,17 @@ Movements and shape editing
 * resize
 * rotate
 * translate
+
+Already included style sheets:
+
+* basic.isy
+* beamer.isy
+* colors.isy
+* decorations.isy
+* note-paper.isy
+* presentation.isy
+* tikz-shapes.isy
+
+Put your own style sheets in a new folder in that stylesheets folder to not be confused when modifying files
+
+For the smallest grid option, add `tikz-shapes` and get 1pt grid, so small you have to zoom first before seeing it
